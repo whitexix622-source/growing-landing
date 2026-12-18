@@ -1,5 +1,5 @@
 # Growing Landing
-
+https://github.com/whitexix622-source/growing-landing.git
 Учебный проект: лендинг-портфолио веб-разработчика на HTML, CSS и Vanilla JavaScript.
 Растёт от лабораторной к лабораторной; без сторонних библиотек и сервера.
 

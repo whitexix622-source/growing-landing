@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Travel Kyrgyzstan">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9ccff"/><stop offset="1" stop-color="#b79bff"/></linearGradient></defs>
+<rect width="600" height="400" fill="url(#g)"/>
+<rect x="40" y="40" width="260" height="150" rx="18" fill="#fff" fill-opacity=".72"/>
+<circle cx="66" cy="66" r="7" fill="#6d3df0"/><circle cx="88" cy="66" r="7" fill="#6d3df0" opacity=".6"/><circle cx="110" cy="66" r="7" fill="#6d3df0" opacity=".35"/>
+<rect x="62" y="92" width="216" height="14" rx="7" fill="#6d3df0" opacity=".28"/>
+<rect x="62" y="118" width="140" height="14" rx="7" fill="#6d3df0" opacity=".28"/>
+<rect x="62" y="150" width="90" height="22" rx="11" fill="#6d3df0" opacity=".75"/>
+<text x="560" y="350" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="150" font-weight="800" fill="#fff" fill-opacity=".75">04</text>
+<text x="40" y="360" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#6d3df0">Travel Kyrgyzstan</text>
+</svg>

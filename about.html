@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Страница «Обо мне» — Growing Landing">
+    <title>Обо мне — Growing Landing</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/about.js" defer></script>
+</head>
+<body>
+<header class="header" id="top">
+    <div class="container header-inner">
+        <a class="brand" href="index.html"><span class="brand-mark">G</span> grow<span class="brand-dot">.</span>dev</a>
+        <nav class="nav" aria-label="Основная навигация">
+            <a href="index.html">← На главную</a><a href="#profile">Профиль</a><a href="#stats">Статистика</a><a href="#text">Описание</a><a href="#level">Уровень</a><a href="#access">Доступ</a><a href="#category">Категория</a><a href="#card">Карточка</a>
+        </nav>
+        <a class="header-cta" href="index.html#contact">Обсудить проект <span>↗</span></a>
+    </div>
+</header>
+
+<main>
+    <section class="section container about" id="profile">
+        <div class="section-heading">
+            <div><p class="section-label">Профиль</p>
+                <h2 id="profile-title">Загрузка…</h2></div>
+            <p class="section-intro" id="profile-description">Загрузка…</p>
+        </div>
+        <div class="about-grid">
+            <div class="about-panel">
+                <div class="panel-icon">✳</div>
+                <h3 id="profile-name">Имя</h3>
+                <p>Профессия: <strong id="profile-profession">…</strong></p>
+                <p>Город: <strong id="profile-city">…</strong></p>
+                <p>Возраст: <strong id="profile-age">…</strong></p>
+                <p>Студент: <strong id="profile-student">…</strong></p>
+            </div>
+            <aside class="learning-panel"><p class="learning-caption">ПРОЕКТ</p>
+                <div class="progress-label"><strong id="project-name">…</strong><span>Лекция №6</span></div>
+                <div class="progress-track"><span></span></div>
+                <p>Все данные на этой странице подставляет JavaScript.</p></aside>
+        </div>
+    </section>
+
+    <section class="section section-soft" id="stats">
+        <div class="container">
+            <div class="section-heading">
+                <div><p class="section-label">Моя статистика</p>
+                    <h2>Считаю <em>в JavaScript.</em></h2></div>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card"><strong id="stat-done">0</strong><span>Завершено проектов</span></div>
+                <div class="stat-card"><strong id="stat-new">0</strong><span>Новых проектов</span></div>
+                <div class="stat-card"><strong id="stat-total">0</strong><span>Всего проектов</span></div>
+                <div class="stat-card"><strong id="stat-avg">0</strong><span>В среднем проектов в месяц</span></div>
+                <div class="stat-card"><strong id="stat-rest">0</strong><span>Остаток от деления на 2</span></div>
+                <div class="stat-card"><strong id="stat-hours">0</strong><span>Часов практики всего</span></div>
+                <div class="stat-card"><strong id="stat-final">0</strong><span>Проектов после корректировок</span></div>
+                <div class="stat-card"><strong id="stat-string">0</strong><span>Number("5") + 2</span></div>
+                <div class="stat-card"><strong id="stat-number-to-string">0</strong><span>String(2026) — строка</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section container" id="text">
+        <div class="section-heading">
+            <div><p class="section-label">Описание</p>
+                <h2>Два способа <em>собрать текст.</em></h2></div>
+        </div>
+        <div class="about-panel">
+            <h3>Конкатенация (+)</h3>
+            <p id="sentence-concat">…</p>
+            <h3>Шаблонная строка (${})</h3>
+            <p id="sentence-template">…</p>
+            <h3>Заголовок проекта</h3>
+            <p id="project-upper">…</p>
+            <p>Длина имени: <strong id="name-length">…</strong> · Профессия строчными: <strong id="profession-lower">…</strong></p>
+        </div>
+    </section>
+
+    <!-- ЛАБ. 7. Задание 1 -->
+    <section class="section section-soft" id="level">
+        <div class="container">
+            <div class="section-heading">
+                <div><p class="section-label">Лабораторная №7 · задание 1</p>
+                    <h2>Мой уровень <em>разработчика.</em></h2></div>
+                <p class="section-intro">Уровень определяется через if…else if…else по числу проектов.</p>
+            </div>
+            <div class="lab-block">
+                <h3>Мой уровень разработчика</h3>
+                <div class="lab-row"><span>Проектов</span><strong id="level-projects">…</strong></div>
+                <div class="lab-row"><span>Возраст</span><strong id="level-age">…</strong></div>
+                <div class="lab-row"><span>Опыт, месяцев</span><strong id="level-experience">…</strong></div>
+                <div class="lab-row"><span>Уровень</span><strong id="level-result">…</strong></div>
+                <div class="lab-row"><span>Возрастной статус</span><strong id="age-status">…</strong></div>
+                <div class="lab-row"><span>Статус Junior</span><strong id="junior-status">…</strong></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ЛАБ. 7. Задание 2 -->
+    <section class="section container" id="access">
+        <div class="section-heading">
+            <div><p class="section-label">Лабораторная №7 · задание 2</p>
+                <h2>Доступ и <em>стоимость услуг.</em></h2></div>
+            <p class="section-intro">Логические операторы &amp;&amp;, || и ! и расчёт скидки по статусу.</p>
+        </div>
+        <div class="lab-block">
+            <h3>Доступ и стоимость услуг</h3>
+            <div class="lab-row"><span>Статус пользователя</span><strong id="access-role">…</strong></div>
+            <div class="lab-row"><span>Зарегистрирован</span><strong id="access-registered">…</strong></div>
+            <div class="lab-row"><span>Доступ</span><strong id="access-result">…</strong></div>
+            <div class="lab-row"><span>Исходная цена</span><strong id="price-base">…</strong></div>
+            <div class="lab-row"><span>Скидка</span><strong id="price-percent">…</strong></div>
+            <div class="lab-row"><span>Сумма скидки</span><strong id="price-discount">…</strong></div>
+            <div class="lab-row"><span>Итоговая стоимость</span><strong id="price-final">…</strong></div>
+        </div>
+    </section>
+
+    <!-- ЛАБ. 7. Задание 3 -->
+    <section class="section section-soft" id="category">
+        <div class="container">
+            <div class="section-heading">
+                <div><p class="section-label">Лабораторная №7 · задание 3</p>
+                    <h2>Выбор категории <em>проекта.</em></h2></div>
+                <p class="section-intro">Значение select читается через .value и разбирается в switch.</p>
+            </div>
+            <div class="lab-block">
+                <h3>Выбор категории проекта</h3>
+                <div class="select-wrap">
+                    <label for="projectType">Категория:</label>
+                    <select id="projectType">
+                        <option value="web">Веб-сайт</option>
+                        <option value="mobile">Мобильное приложение</option>
+                        <option value="game" selected>Игра</option>
+                        <option value="design">UX/UI дизайн</option>
+                        <option value="other">Другое</option>
+                    </select>
+                </div>
+                <div class="lab-row"><span>Категория</span><strong id="category-name">…</strong></div>
+                <div class="lab-row"><span>Описание</span><strong id="category-description">…</strong></div>
+                <div class="lab-row"><span>Пример проекта</span><strong id="category-example">…</strong></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ЛАБ. 7. Задание 4 -->
+    <section class="section container" id="card">
+        <div class="section-heading">
+            <div><p class="section-label">Лабораторная №7 · задание 4</p>
+                <h2>Итоговая карточка <em>разработчика.</em></h2></div>
+            <p class="section-intro">Все значения берутся из уже вычисленных переменных.</p>
+        </div>
+        <div class="dev-card">
+            <section class="dev-profile"><h4>Профиль</h4>
+                <div class="lab-row"><span>Имя</span><strong id="card-name">…</strong></div>
+                <div class="lab-row"><span>Возраст</span><strong id="card-age">…</strong></div>
+                <div class="lab-row"><span>Статус</span><strong id="card-adult">…</strong></div></section>
+            <section class="dev-level"><h4>Уровень</h4>
+                <div class="lab-row"><span>Проектов</span><strong id="card-projects">…</strong></div>
+                <div class="lab-row"><span>Уровень</span><strong id="card-level">…</strong></div>
+                <div class="lab-row"><span>Опыт</span><strong id="card-experience">…</strong></div>
+                <div class="lab-row"><span>Junior</span><strong id="card-junior">…</strong></div></section>
+            <section class="dev-category"><h4>Категория проекта</h4>
+                <div class="lab-row"><span>Категория</span><strong id="card-category">…</strong></div>
+                <div class="lab-row"><span>Описание</span><strong id="card-description">…</strong></div>
+                <div class="lab-row"><span>Пример</span><strong id="card-example">…</strong></div></section>
+            <section class="dev-access"><h4>Доступ</h4>
+                <div class="lab-row"><span>Статус доступа</span><strong id="card-access">…</strong></div></section>
+            <section class="dev-price"><h4>Стоимость</h4>
+                <div class="lab-row"><span>Исходная цена</span><strong id="card-price-base">…</strong></div>
+                <div class="lab-row"><span>Скидка</span><strong id="card-price-discount">…</strong></div>
+                <div class="lab-row"><span>Итого</span><strong id="card-price-final">…</strong></div></section>
+            <section class="dev-status"><h4>Статус проекта</h4>
+                <div class="lab-row"><span>Проект</span><strong id="card-project-status">…</strong></div></section>
+        </div>
+    </section>
+</main>
+<footer class="footer">
+    <div class="container footer-inner"><a class="brand" href="index.html"><span class="brand-mark">G</span> grow<span
+            class="brand-dot">.</span>dev</a><span>Учебный проект · Growing Landing</span><a href="#top">Наверх ↑</a>
+    </div>
+</footer>
+</body>
+</html>
